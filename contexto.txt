@@ -1,0 +1,45 @@
+CONTEXTO DEL NEGOCIO — GestixHome
+==================================
+
+Nombre comercial: GestixHome
+Bajada del logo: GestixHome · Venta de Propiedades (texto pequeño en mayúsculas bajo el nombre, alineado a la derecha, igual que GestixPro)
+Familia de marcas: Gestix (GestixPro · Agencia Digital, GestixGo · Transporte de Pasajeros, GestixHome · Venta de Propiedades)
+Responsable: Leonardo Muñoz
+Tipo de sitio: negocio de servicios (venta de propiedades / corretaje). Objetivo: contacto por WhatsApp.
+
+Qué hace
+- Venta de propiedades. Por ahora hay una sola propiedad en venta, ubicada en el centro de San Antonio (Región de Valparaíso).
+- Capta propiedades de personas que quieran vender: invita a vender con él.
+- Base en Santiago; vende en Santiago y sus alrededores (zonas cercanas a Santiago).
+
+Cómo presenta cada propiedad (diferenciador)
+- Recorrido 360° del interior de la propiedad.
+- Tour virtual en el que el visitante se puede desplazar entre ambientes.
+- Plano de la propiedad como los que hacen los arquitectos, cuando esté disponible.
+
+Cómo vende
+- Métodos tradicionales de venta.
+- Publicación en portales inmobiliarios para vender más rápido.
+
+Públicos
+1. Quien quiere ver y comprar una propiedad.
+2. Quien quiere vender su propiedad.
+Normalmente el visitante ya sabe a qué entra: el sitio debe darle las dos opciones de forma simple desde el inicio.
+
+Contacto
+- WhatsApp: +56975233425 (el mismo de GestixPro)
+- Correo: gestixpro@gmail.com (el mismo de GestixPro)
+- Ciudad: Santiago, Chile
+
+Propiedad 1
+- Ubicación: centro de San Antonio, Región de Valparaíso
+- Estado: en venta
+- [FALTA: tipo (casa/departamento), precio, m² construidos y de terreno, dormitorios, baños, estacionamiento, descripción, fotos]
+- [FALTA: enlace del recorrido 360° / tour virtual y archivo del plano]
+
+Datos que faltan
+- [FALTA: razón social, RUT y domicilio del responsable para la política de privacidad]
+- [FALTA: dominio propio (se usa https://soyleomunoz.github.io/gestixhome/ mientras tanto)]
+- [FALTA: Instagram/redes propias de GestixHome]
+- [FALTA: IDs de publicidad (Meta Pixel, Google)]
+- [FALTA: condiciones comerciales (comisión, exclusividad), testimonios]

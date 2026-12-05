@@ -1,0 +1,18 @@
+PALETA — GestixHome (propuesta, Caso D: sin paleta previa)
+==========================================================
+
+Lógica: verde pino profundo para transmitir solidez, hogar y confianza (y diferenciarse del azul de GestixPro), con un acento latón cálido que evoca terminaciones de calidad y planos de arquitecto. Neutros arena entibiados hacia el primario.
+
+Primario      Verde pino        #0E2E2B   fondos oscuros (hero, vender, footer), títulos
+Primario 2    Pino medio        #163F3A   superficies sobre fondo oscuro
+Secundario    Salvia            #2F6B62   íconos, enlaces, líneas de plano
+Acento        Latón             #C9974A   CTA principales, detalles (texto encima: #1A1508)
+Acento claro  Latón claro       #E4BC7A   acento sobre fondo oscuro
+Fondo         Arena             #F6F2EA   fondo general
+Superficie    Crema             #FFFDF8   tarjetas
+Texto         Tinta             #1C2624
+Texto suave   Gris verdoso      #56625F   (AA sobre arena y crema)
+Borde         #E4DDD0
+
+Tipografías: Syne (títulos) + DM Sans (texto), alojadas en el propio sitio, igual que la familia Gestix.
+Sensación: profesional, cálida, confiable, moderna, con aire de plano arquitectónico.

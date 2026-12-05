@@ -1,0 +1,11 @@
+# GestixHome · Venta de Propiedades
+
+> GestixHome es la marca de venta de propiedades de Leonardo Muñoz, parte de la familia Gestix (junto a GestixPro, agencia digital, y GestixGo, transporte de pasajeros). Presenta cada propiedad con recorrido 360° del interior, tour virtual con desplazamiento entre ambientes y plano de la propiedad cuando está disponible. También capta propiedades de personas que quieren vender, combinando métodos tradicionales de venta con la publicación en portales inmobiliarios.
+
+- Ubicación: Santiago, Chile; vende en Santiago y sus alrededores
+- Propiedad en venta: una propiedad en el centro de San Antonio (Región de Valparaíso)
+- Contacto: WhatsApp +56 9 7523 3425 · gestixpro@gmail.com
+
+## Páginas principales
+
+- [Inicio](https://soyleomunoz.github.io/gestixhome/): propiedades disponibles, demostración del recorrido 360° y del plano, servicio para vender tu propiedad, zona de trabajo, preguntas frecuentes y contacto por WhatsApp
