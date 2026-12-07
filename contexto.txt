@@ -31,11 +31,18 @@ Contacto
 - Correo: gestixpro@gmail.com (el mismo de GestixPro)
 - Ciudad: Santiago, Chile
 
-Propiedad 1
-- Ubicación: centro de San Antonio, Región de Valparaíso
-- Estado: en venta
-- [FALTA: tipo (casa/departamento), precio, m² construidos y de terreno, dormitorios, baños, estacionamiento, descripción, fotos]
-- [FALTA: enlace del recorrido 360° / tour virtual y archivo del plano]
+Propiedad 1 (primer cliente; con autorización de la dueña)
+- Amplia casa para remodelar en San Antonio Centro, pies del cerro Arena (Región de Valparaíso)
+- Dirección pública: pasaje Nueva Ruiz Tagle, acceso por Gregorio Mira
+- Precio: $90.000.000
+- 5 dormitorios, 2 baños, living-comedor, cocina independiente, logia, bodega; amplios espacios para redistribuir y modernizar
+- Casa muy grande, 2 patios amplios y antejardín que sirve como estacionamiento privado
+- A pasos del centro de San Antonio y su comercio, muy cerca del mall; buena locomoción y conexión a las playas cercanas
+- Sector tranquilo y silencioso, barrio tranquilo y seguro
+- Documentación al día; lista para escriturar y transferir
+- Ideal para familias numerosas, inversionistas o proyecto habitacional
+- 17 fotos en img/propiedades/san-antonio/ (patente del auto difuminada)
+- [FALTA: m² construidos y de terreno, rol/avalúo, enlace del recorrido 360° y plano]
 
 Datos que faltan
 - [FALTA: razón social, RUT y domicilio del responsable para la política de privacidad]

@@ -3,7 +3,7 @@
 > GestixHome es la marca de venta de propiedades de Leonardo Muñoz, parte de la familia Gestix (junto a GestixPro, agencia digital, y GestixGo, transporte de pasajeros). Presenta cada propiedad con recorrido 360° del interior, tour virtual con desplazamiento entre ambientes y plano de la propiedad cuando está disponible. También capta propiedades de personas que quieren vender, combinando métodos tradicionales de venta con la publicación en portales inmobiliarios.
 
 - Ubicación: Santiago, Chile; vende en Santiago y sus alrededores
-- Propiedad en venta: una propiedad en el centro de San Antonio (Región de Valparaíso)
+- Propiedad en venta: amplia casa para remodelar en San Antonio Centro, pies del cerro Arena (Región de Valparaíso), a $90.000.000. 5 dormitorios, 2 baños, living-comedor, cocina independiente, logia, bodega, 2 patios amplios y antejardín que sirve de estacionamiento privado. A pasos del centro y cerca del mall de San Antonio, en barrio tranquilo. Documentación al día, lista para escriturar y transferir. Ficha: https://soyleomunoz.github.io/gestixhome/#propiedad-casa-san-antonio-centro
 - Contacto: WhatsApp +56 9 7523 3425 · gestixpro@gmail.com
 
 ## Páginas principales
