@@ -447,6 +447,8 @@ a.gxf-card:hover{border-color:rgba(255,255,255,.24);transform:translateY(-2px)}
 .footer-fondo{margin-top:16px;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;font-size:.88rem;color:rgba(212,223,220,.7)}
 .footer-fondo a{color:var(--laton-claro);font-weight:600}
 .footer-fondo a:hover{color:#fff}
+.footer-fondo .marca-txt{color:#fff;font-weight:inherit}.marca-txt .home{color:var(--laton)}.marca-txt .pro{color:#00c2e0}
+.footer-fondo a.marca-txt:hover{opacity:.8}
 
 /* Flotantes */
 .wa-flot{position:fixed;right:20px;bottom:20px;z-index:120;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(37,211,102,.7);animation:entraFlot .7s .6s var(--ease) both}
@@ -987,8 +989,8 @@ dialog.modal.ancho{width:min(1100px,calc(100vw - 24px))}
     </div>
     <!-- FAMILIA GESTIX · fin -->
     <div class="footer-fondo">
-      <span>© <span id="anio"></span> GestixHome. Todos los derechos reservados.</span>
-      <span>Hecho con 💛 en Santiago, Chile · Desarrollado por <a href="https://gestixpro.cl/" target="_blank" rel="noopener">GestixPro</a></span>
+      <span>© <span id="anio"></span> <span class="marca-txt">Gestix<span class="home">Home</span></span>. Todos los derechos reservados.</span>
+      <span>Hecho con 💛 en Santiago, Chile · Desarrollado por <a class="marca-txt" href="https://gestixpro.cl/" target="_blank" rel="noopener">Gestix<span class="pro">Pro</span></a></span>
     </div>
   </div>
 </footer>
