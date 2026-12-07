@@ -401,7 +401,7 @@ a.c-dato:hover{border-color:var(--laton);transform:translateX(3px)}
 /* Footer */
 .footer{background:#0A2321;color:var(--en-oscuro-2);padding:64px 0 96px;font-size:.95rem}
 .footer-grid{display:grid;gap:34px}
-@media(min-width:860px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+@media(min-width:860px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr}}
 .footer .logo{color:#fff}.footer .logo small{color:var(--en-oscuro-2)}
 .footer h4{font-family:var(--font-t);color:#fff;font-size:1rem;margin-bottom:14px}
 .footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
@@ -409,8 +409,35 @@ a.c-dato:hover{border-color:var(--laton);transform:translateX(3px)}
 .footer a:hover,.footer .enlace-btn:hover{color:var(--laton-claro)}
 .enlace-btn{background:none;border:0;padding:0;font:inherit;text-align:left}
 .footer-desc{margin:16px 0 0;max-width:340px}
-.familia{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
-.familia span,.familia a{font-size:.82rem;padding:5px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.14)}
+/* FAMILIA GESTIX · inicio — bloque compartido: mismo código en gestixpro, gestixgo y gestixhome.
+   Logos oficiales: si cambia un logo en cualquiera de las 3 webs, actualizar este bloque en las 3. */
+.gxf{margin-top:40px;padding:24px;border-radius:var(--gxf-radio,20px);border:1px solid rgba(255,255,255,.09);background:rgba(255,255,255,.025);display:grid;gap:18px}
+.gxf-intro{margin:0;font-family:"DM Sans",system-ui,sans-serif;font-size:.92rem;line-height:1.6;color:rgba(231,236,245,.62)}
+.gxf-intro strong{display:block;color:#fff;font-weight:600;font-size:1rem}
+.gxf-list{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+.gxf-card{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 14px;padding:16px 18px;border-radius:14px;border:1px solid rgba(255,255,255,.09);background:rgba(255,255,255,.03);text-decoration:none;transition:border-color .25s,transform .25s}
+a.gxf-card:hover{border-color:rgba(255,255,255,.24);transform:translateY(-2px)}
+.gxf-tag{flex:none;font-family:"DM Sans",system-ui,sans-serif;font-size:.74rem;font-weight:500;line-height:1.4;padding:5px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.18);color:rgba(231,236,245,.75);white-space:nowrap}
+.gxf-card.is-here{border-color:var(--gxf-borde);background:var(--gxf-fondo)}
+.gxf-card.is-here .gxf-tag{background:var(--gxf-etiqueta);color:var(--gxf-etiqueta-texto);border-color:transparent;font-weight:600}
+.gxf-logo{display:inline-flex;flex-direction:column;align-items:flex-end;font-family:"Syne",system-ui,sans-serif;font-weight:800;font-size:1.25rem;line-height:1.05;color:#fff;white-space:nowrap}
+.gxf-logo b{font-weight:800}
+.gxf-logo small{display:block;font-family:"DM Sans",system-ui,sans-serif;text-transform:uppercase}
+.gxf-logo.pro{letter-spacing:-.02em}
+.gxf-logo.pro b{color:#00c2e0}
+.gxf-logo.pro small{margin-right:-.22em;margin-top:3px;font-size:.42em;font-weight:600;letter-spacing:.22em;color:#7a8eab}
+.gxf-logo.go{letter-spacing:-.02em;line-height:1}
+.gxf-logo.go b{color:#FF6B1A}
+.gxf-logo.go small{margin-top:.35em;font-size:.4em;font-weight:500;letter-spacing:.14em;color:#9AA6BD}
+.gxf-logo.home{letter-spacing:-.01em}
+.gxf-logo.home b{color:#C9974A}
+.gxf-logo.home small{margin-right:-.22em;margin-top:3px;font-size:.42em;font-weight:500;letter-spacing:.22em;color:#A9BDB8}
+@media (min-width:1080px){.gxf-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:480px){.gxf{padding:18px}.gxf-card{padding:14px}.gxf-logo{font-size:1.1rem}}
+/* FAMILIA GESTIX · fin */
+/* Familia Gestix · colores de este sitio (tarjeta "Estás aquí") */
+.gxf{--gxf-radio:var(--r-lg);--gxf-borde:rgba(201,151,74,.6);--gxf-fondo:rgba(201,151,74,.08);--gxf-etiqueta:var(--laton);--gxf-etiqueta-texto:var(--laton-ink)}
+.footer a.gxf-card{color:inherit}
 .footer-fondo{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:.88rem;color:rgba(212,223,220,.7)}
 .footer-fondo a{color:var(--laton-claro);font-weight:600}
 .footer-fondo a:hover{color:#fff}
@@ -938,21 +965,21 @@ dialog.modal.ancho{width:min(1100px,calc(100vw - 24px))}
           <li><a href="#" data-wa data-wa-msg="general">WhatsApp +56 9 7523 3425</a></li>
           <li><a href="mailto:gestixpro@gmail.com">gestixpro@gmail.com</a></li>
           <li>Santiago, Chile</li>
-        </ul>
-      </div>
-      <div>
-        <h4>Familia Gestix</h4>
-        <div class="familia">
-          <a href="https://gestixpro.cl/" target="_blank" rel="noopener">GestixPro</a>
-          <span>GestixGo</span>
-          <span>GestixHome</span>
-        </div>
-        <ul style="margin-top:16px">
           <li><button type="button" class="enlace-btn" data-abrir="politica-de-privacidad">Política de privacidad</button></li>
           <li class="oculto" id="prefCookiesItem"><button type="button" class="enlace-btn" id="prefCookies">Preferencias de cookies</button></li>
         </ul>
       </div>
     </div>
+    <!-- FAMILIA GESTIX · inicio (bloque compartido: mismo código en las 3 webs; solo cambia la tarjeta "Estás aquí") -->
+    <div class="gxf" role="group" aria-labelledby="gxf-titulo">
+      <p class="gxf-intro" id="gxf-titulo"><strong>Parte de la familia Gestix.</strong>Tres empresas hermanas que comparten una misma forma de trabajar: orden, tecnología y trato directo.</p>
+      <div class="gxf-list">
+        <a class="gxf-card" href="https://gestixpro.cl/" target="_blank" rel="noopener" aria-label="GestixPro, Agencia Digital: visitar sitio"><span class="gxf-logo pro"><span>Gestix<b>Pro</b></span><small>Agencia Digital</small></span><span class="gxf-tag">Visitar</span></a>
+        <a class="gxf-card" href="https://soyleomunoz.github.io/gestixgo/" target="_blank" rel="noopener" aria-label="GestixGo, Transporte de Pasajeros: visitar sitio"><span class="gxf-logo go"><span>Gestix<b>Go</b></span><small>Transporte de Pasajeros</small></span><span class="gxf-tag">Visitar</span></a>
+        <div class="gxf-card is-here" aria-current="page" aria-label="GestixHome, Venta de Propiedades: estás aquí"><span class="gxf-logo home"><span>Gestix<b>Home</b></span><small>Venta de Propiedades</small></span><span class="gxf-tag">Estás aquí</span></div>
+      </div>
+    </div>
+    <!-- FAMILIA GESTIX · fin -->
     <div class="footer-fondo">
       <span>© <span id="anio"></span> GestixHome. Todos los derechos reservados.</span>
       <span>Hecho con 💛 en Santiago, Chile · Desarrollado por <a href="https://gestixpro.cl/" target="_blank" rel="noopener">GestixPro</a></span>
