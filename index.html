@@ -464,11 +464,12 @@ dialog.modal.ancho{width:min(1100px,calc(100vw - 24px))}
 .prop:hover .prop-portada img{transform:scale(1.04)}
 .prop-fotos{position:absolute;right:14px;bottom:14px;display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:rgba(14,46,43,.82);color:#fff;font-size:.82rem;font-weight:600;pointer-events:none}
 .prop-fotos svg{width:16px;height:16px;color:var(--laton-claro)}
-.galeria{position:relative;border-radius:var(--r);overflow:hidden;background:var(--pino)}
-.gal-pista{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:4/3;max-height:min(62vh,560px);width:100%}
+.galeria{position:relative;border-radius:var(--r);overflow:hidden;background:#0B1513}
+.gal-pista{display:flex;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:4/3;max-height:min(62vh,560px);width:100%}
 .gal-pista::-webkit-scrollbar{display:none}
-.gal-item{flex:0 0 100%;min-width:0;margin:0;scroll-snap-align:center;position:relative;display:grid;place-items:center}
-.gal-item img{width:100%;height:100%;object-fit:contain}
+.gal-item{flex:0 0 100%;min-width:0;height:100%;margin:0;scroll-snap-align:center;scroll-snap-stop:always;position:relative;overflow:hidden}
+.gal-item img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.gal-item img.gal-fondo{object-fit:cover;filter:blur(22px) brightness(.55);transform:scale(1.15)}
 .gal-item figcaption{position:absolute;left:12px;bottom:12px;padding:5px 11px;border-radius:999px;background:rgba(14,46,43,.8);color:#fff;font-size:.8rem}
 .gal-nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,253,248,.92);color:var(--pino);display:grid;place-items:center;box-shadow:var(--sombra)}
 .gal-nav:hover{background:var(--laton);color:var(--laton-ink)}
@@ -1361,7 +1362,7 @@ function abrirFicha(id, origen, alCargar){
   const fotos = p.fotos || [];
   $('#fpTitulo').textContent = p.titulo;
   const galeria = fotos.length ? `<div class="galeria">
-      <div class="gal-pista" id="galPista" tabindex="0" aria-label="Fotos de la propiedad. Usa las flechas para avanzar.">${fotos.map((x, k) => `<figure class="gal-item"><img src="${esc(x.src)}" alt="${esc(x.alt)}" loading="${k < 2 ? 'eager' : 'lazy'}"><figcaption>${esc(x.alt)}</figcaption></figure>`).join('')}</div>
+      <div class="gal-pista" id="galPista" tabindex="0" aria-label="Fotos de la propiedad. Usa las flechas para avanzar.">${fotos.map((x, k) => `<figure class="gal-item"><img class="gal-fondo" src="${esc(x.src)}" alt="" aria-hidden="true" loading="${k < 2 ? 'eager' : 'lazy'}"><img src="${esc(x.src)}" alt="${esc(x.alt)}" loading="${k < 2 ? 'eager' : 'lazy'}"><figcaption>${esc(x.alt)}</figcaption></figure>`).join('')}</div>
       <button type="button" class="gal-nav ant" id="galAnt" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
       <button type="button" class="gal-nav sig" id="galSig" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
       <span class="gal-cont" id="galCont" aria-live="polite">1 / ${fotos.length}</span>
