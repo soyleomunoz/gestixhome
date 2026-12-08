@@ -16,3 +16,14 @@ Es **el mismo código en las 3 webs** (soyleomunoz/gestixpro, soyleomunoz/gestix
 - **Si cambia el logo (nombre, texto pequeño, colores, tipografía) de cualquiera de las 3 empresas, actualizar de inmediato
   la franja en las 3 webs**, para que los logos oficiales queden siempre en sintonía. Lo mismo si cambia el dominio de alguna
   (enlaces de "Visitar": hoy gestixpro.cl y soyleomunoz.github.io/gestixgo|gestixhome).
+
+## Regla fija: las propiedades las lee la web Familia Gestix
+
+La web de la familia Gestix (soyleomunoz/familiagestix) lee **cada hora** lo publicado aquí para su sección
+"Proyectos y clientes" (script `tools/sync_proyectos.py` de ese repo). Lee el arreglo `const PROPIEDADES = [...]` de
+`index.html`, y de cada propiedad: `id`, `titulo`, `estado`, `precio`, `datos` (primeros 4), `descripcion` y la primera foto
+de `fotos` (`src` y `alt`). El enlace apunta a `#propiedades`.
+
+Agregar, cambiar o quitar una propiedad en `PROPIEDADES` basta para que se refleje allá. **No renombrar `PROPIEDADES`,
+esos campos ni el id `propiedades` sin actualizar también `tools/sync_proyectos.py` en soyleomunoz/familiagestix**; si no,
+esa sección deja de actualizarse (queda como estaba, no se vacía).
