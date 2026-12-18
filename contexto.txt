@@ -46,7 +46,7 @@ Propiedad 1 (primer cliente; con autorización de la dueña)
 
 Datos que faltan
 - [FALTA: razón social, RUT y domicilio del responsable para la política de privacidad]
-- [FALTA: dominio propio (se usa https://soyleomunoz.github.io/gestixhome/ mientras tanto)]
+- Dominio propio: https://www.gestixhome.cl/
 - [FALTA: Instagram/redes propias de GestixHome]
 - [FALTA: IDs de publicidad (Meta Pixel, Google)]
 - [FALTA: condiciones comerciales (comisión, exclusividad), testimonios]
